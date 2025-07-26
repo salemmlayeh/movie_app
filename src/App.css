@@ -1,15 +1,16 @@
-.img{
-    width: 270px;
-    height: auto;
-    margin-bottom: 80px ;
+body {
+  background-color: #f0f2f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
 
+.App {
+  text-align: center;
+  padding: 20px;
 }
-.rep{
-    display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-.ref{
-    display: flex;
+
+h1 {
+  margin-bottom: 30px;
+  color: #2c3e50;
 }
