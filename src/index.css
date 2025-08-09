@@ -1,6 +1,18 @@
-body {
+/* Reset default browser styles */
+* {
   margin: 0;
   padding: 0;
-  font-family: sans-serif;
-  background-color: #f0f0f0;
+  box-sizing: border-box;
+}
+
+/* Global font and background */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Make sure root takes full height */
+html, body, #root {
+  height: 100%;
 }
